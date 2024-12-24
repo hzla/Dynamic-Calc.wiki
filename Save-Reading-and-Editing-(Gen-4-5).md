@@ -20,7 +20,7 @@ Except for the batch edging function, after making any changes to a pokemon, you
 
 You can pre-damage a pokemon in your party by first selecting the pokemon in the calc and modifying its current HP stat. 
 
-You can pre-status a pokemon in your party by setting its status in the calc. Setting status to sleep will always result in your pokemon waking up the first turn. 
+You can pre-status a pokemon in your party by setting its status in the calc. In gen 4, setting status to sleep will always result in your pokemon waking up the first turn.  
 
 ## General Functions
 
