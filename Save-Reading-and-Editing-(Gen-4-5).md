@@ -40,6 +40,13 @@ All selected pokemon will now be set to 1 exp away from whatever level you enter
 
 It does not matter whether or not pokemon are in your party or in the box for edging. Because Dynamic Calc has access to the rom hack's pokemon data, stats will not revert to base game stats like they would if you used PKHex to edge in party. 
 
+## Downloading your Save
+
+After making any changes to a save file, a changelog and the download .sav button will appear. Click the download .sav button to download
+
+<img width="360" alt="Screenshot 2024-12-24 at 4 42 08 PM" src="https://github.com/user-attachments/assets/c30b6d52-e876-4735-903e-574f66e6fdde" />
+
+
 
 
 
