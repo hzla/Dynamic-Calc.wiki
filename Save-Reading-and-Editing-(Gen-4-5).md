@@ -8,7 +8,13 @@ For generation 4/5 calcs, you can import your sets by directly reading the save 
 
 ### Editing Save Files
 
-Once a save has been loaded, you will have access to a few save editing functions. 
+Once a save has been loaded and you've clicked Import, you should see your party loaded on the left side and you will have access to a few save editing functions. 
+
+<img width="509" alt="Screenshot 2024-12-24 at 4 36 18 PM" src="https://github.com/user-attachments/assets/5fc89aa9-fdf5-4ea7-a79d-55163eaf2028" />
+
+Except for the batch edging function, after making any changes to a pokemon, you must click save to apply the changes. 
+
+<img width="514" alt="Screenshot 2024-12-24 at 4 39 11 PM" src="https://github.com/user-attachments/assets/7d78c611-59d6-4941-8fe6-e669e529a836" />
 
 ## Party Pokemon specific functions
 
@@ -18,7 +24,7 @@ You can pre-status a pokemon in your party by setting its status in the calc. Se
 
 ## General Functions
 
-You can modify the moveset, items and level of any pokemon.
+You can modify the moveset, items and level, evs, and nature (if gen 5) of any pokemon.
 
 ## Edging/Modifying Level
 
