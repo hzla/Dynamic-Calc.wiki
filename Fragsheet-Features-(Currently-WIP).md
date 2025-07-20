@@ -66,6 +66,7 @@ Rising Ruby/Sinking Saphire
 Sacred Gold/Storm Silver
 Sterling Silver 1.16
 Vintage White
+Emerald Imperium 1.2
 ```
 
 
