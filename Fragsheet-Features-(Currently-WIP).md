@@ -48,6 +48,26 @@ You can download a copy of your current sheet data to share or preserve with the
 
 To view any backup, simply load it in with the import Button
 
+# Current Supported Games
+
+```
+Ancestral X
+Blaze Black
+Blaze Black 2 Original
+Blaze Black 2/Volt White 2 Redux 1.4
+Emerald Kaizo
+Ancestral X
+Fire Red Omega
+Inclement Emerald No EVs
+Inclement Emerald
+Luminescent Platinum
+Renegade Platinum
+Rising Ruby/Sinking Saphire
+Sacred Gold/Storm Silver
+Sterling Silver 1.16
+Vintage White
+```
+
 
 
 
