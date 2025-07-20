@@ -7,7 +7,7 @@ Dynamic Calc offers a way to track your pokemon's KO's and compiles the data to 
 
 Encounters are automatically added to the fragsheet when your sets are imported. For calcs that have savereader functions implemented (gen 4/5), their met location and nickname will be imported as well. Met location and Nickname's can also be edited directly in the sheet by double clicking the cell.
 
-To record a KO, simply right click the right side pokemon sprite. Which will have a red outline when hovered over. Clicking will cause the +1 Frag! message to appear. You can click the same image again to undo the action. 
+To record a KO, simply right click the right side pokemon sprite. Which will have a teal outline when hovered over. Clicking will cause the +1 Frag! message to appear. You can click the same image again to undo the action. 
 
 KO's will be automatically sorted into their correct split using the gym level caps of the calc you are on. 
 
