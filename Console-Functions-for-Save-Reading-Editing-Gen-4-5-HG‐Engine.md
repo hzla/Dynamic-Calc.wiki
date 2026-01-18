@@ -37,7 +37,7 @@ duplicatePokemonSlot("box:10", "box:200");
 
 ### 4) inspect and script using computed indices
 
-```
+```js
 editPokemon("party:2", ({ pkm, indices, setWord }) => {
   console.log(indices);        // { species, moves, nickname, met, ... }
   console.log(pkm.decryptedData);
