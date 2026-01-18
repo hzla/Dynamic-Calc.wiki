@@ -10,10 +10,12 @@ editPokemon("party:0", ({ setSpecies, setMove }) => {
 
 ### 2) Arbitrary Species Info Modifications
 
+```js
 // Directly set the species word for box slot 12
 // (word index 0 corresponds to species in mon data block)
 const meta = editPokemonWord("box:12", 0, 150); // Mewtwo (example)
 console.log(meta.indices); // Inspect computed block offsets
+```
 
 ### 3) Editing Pokemon Moves
 ```js
