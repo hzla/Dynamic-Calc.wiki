@@ -1,5 +1,24 @@
 ## Example Console Usage
 
+### Getting indexes for pokemon/moves
+
+This is just for if you don't already know the move and pokemon indexes to use in the console functions
+
+```js
+// For pokemon remove all punctuation and spaces to use lower case
+
+sav_pok_names.indexOf("luxray")
+// returns 405
+sav_pok_names.indexOf("tapukoko")
+// returns 835
+
+// for moves, use the in game name with all punctuation and spaces
+
+sav_move_names.indexOf("X-Scissor")
+// returns 404
+```
+
+
 ### 1) Set species and first move of a Party Pokémon
 ```js
 editPokemon("party:0", ({ setSpecies, setMove }) => {
