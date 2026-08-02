@@ -9,3 +9,6 @@
 <img width="809" height="257" alt="Screenshot 2026-08-02 at 8 29 12 AM" src="https://github.com/user-attachments/assets/dc4ddb64-2874-4f72-97ab-98b6b51790b4" />
 
 4. Export Rom on the Top Right
+
+
+Frags will now be tracked on each pokemon's summary screen. Frags are tracked across all pokemon within the same species family and all instances of pokemon in that species family share the same count. Uploading your save file to Dynamic Calc will allow you to view full Battle Logs.
