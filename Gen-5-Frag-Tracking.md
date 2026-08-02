@@ -12,3 +12,6 @@
 
 
 Frags will now be tracked on each pokemon's summary screen. Frags are tracked across all pokemon within the same species family and all instances of pokemon in that species family share the same count. Uploading your save file to Dynamic Calc will allow you to view full Battle Logs.
+
+
+<img width="457" height="309" alt="Screenshot_2026-08-02_at_8 03 32_AM" src="https://github.com/user-attachments/assets/0372d546-1a7f-4159-bc28-9f1a2849dc76" />
